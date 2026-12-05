@@ -77,8 +77,6 @@ needed improvement:
 -   I preferred having a student profile and dashboard visible in the
     sidebar.
 -   Deadlines and unopened-email status needed to be easier to notice.
--   I wanted the prototype to demonstrate interactions beyond simply
-    organising emails.
 
 **Key prompt / request summary**
 
